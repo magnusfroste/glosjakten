@@ -180,15 +180,13 @@
       '<circle cx="30" cy="74" r="3.6" fill="#c8cfd6"/><circle cx="70" cy="74" r="3.6" fill="#c8cfd6"/>',
     bike: '<circle cx="26" cy="66" r="17" fill="none" stroke="#2b3440" stroke-width="5"/>' +
       '<circle cx="74" cy="66" r="17" fill="none" stroke="#2b3440" stroke-width="5"/>' +
-      '<path d="M26 66 L46 40 L66 66 M46 40 L74 66 M46 40 L60 40" stroke="#c9503f" stroke-width="5" fill="none" stroke-linecap="round"/>' +
-      '<path d="M40 40 h12" stroke="#2b3440" stroke-width="5" stroke-linecap="round"/>',
+      '<path d="M26 66 L40 42 L48 66 Z M40 42 H66 L48 66 M66 42 L74 66 M40 42 L37 32 M66 42 L63 30" stroke="#c9503f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<path d="M31 31 h12 M58 29 h12" stroke="#2b3440" stroke-width="5" stroke-linecap="round"/>',
     boat: '<path d="M14 62 h72 l-14 20 h-44z" fill="#8a5f36"/>' +
       '<rect x="48" y="16" width="5" height="46" fill="#2b3440"/>' +
       '<polygon points="53,20 84,56 53,56" fill="#f5f0e6" stroke="#d9cfc0" stroke-width="2"/>' +
       '<path d="M8 84 q10 6 20 0 q10 6 20 0 q10 6 20 0 q10 6 20 0" stroke="#4f8fbf" stroke-width="4" fill="none"/>',
-    ball: '<circle cx="50" cy="50" r="32" fill="#f5f0e6" stroke="#2b3440" stroke-width="4"/>' +
-      '<polygon points="50,34 64,44 59,60 41,60 36,44" fill="#2b3440"/>' +
-      '<path d="M50 18 v16M18 50 h18M82 50 h-18M32 76 l9 -16M68 76 l-9 -16" stroke="#2b3440" stroke-width="4"/>',
+    ball: '<clipPath id="gjBall"><circle cx="50" cy="50" r="32"/></clipPath><circle cx="50" cy="50" r="32" fill="#f5f0e6"/><g clip-path="url(#gjBall)" fill="#2b3440"><path d="M50.0 38.4 L61.1 46.4 L56.8 59.4 L43.2 59.4 L38.9 46.4 Z"/><path d="M50.0 24.7 L42.3 19.1 L45.2 10.0 L54.8 10.0 L57.7 19.1 Z M74.1 42.2 L77.0 33.1 L86.6 33.1 L89.6 42.2 L81.8 47.8 Z M64.9 70.5 L74.5 70.5 L77.4 79.6 L69.7 85.2 L61.9 79.6 Z M35.1 70.5 L38.1 79.6 L30.3 85.2 L22.6 79.6 L25.5 70.5 Z M25.9 42.2 L18.2 47.8 L10.4 42.2 L13.4 33.1 L23.0 33.1 Z"/></g><path d="M50.0 38.4 L50.0 26.7 M61.1 46.4 L72.1 42.8 M56.8 59.4 L63.7 68.8 M43.2 59.4 L36.3 68.8 M38.9 46.4 L27.9 42.8" stroke="#2b3440" stroke-width="3.2"/><circle cx="50" cy="50" r="32" fill="none" stroke="#2b3440" stroke-width="4.0"/>',
     book: '<path d="M50 30 q-18 -10 -34 -4 v46 q16 -6 34 4 q18 -10 34 -4 v-46 q-16 -6 -34 4z" fill="#f5f0e6" stroke="#2b3440" stroke-width="3"/>' +
       '<path d="M50 30 v46" stroke="#2b3440" stroke-width="3"/>' +
       '<g stroke="#b9ab92" stroke-width="2.4"><path d="M24 40 h18M24 50 h18M58 40 h18M58 50 h18"/></g>',
