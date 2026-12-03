@@ -364,6 +364,7 @@
     var p = S.p;
     var ratt = p.niva === 2 ? ORD[p.ratt].en : p.ratt;
     if (varde === ratt) {
+      S.klar = true; /* a second tap on the same card must not count twice */
       S.ratt++; S.item++;
       markera(varde, "ratt");
       kottenByt("firar");
